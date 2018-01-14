@@ -31,3 +31,25 @@ Playing off the XML example above, we will go inside the window, and select some
 It is worth mentioning that there is no depth of descendants you cannot reach. This is philosophically deep. It implies we can use the following pseudo-code:
 
 `1st-element > 2nd-element .. > N'th-element {}`
+***
+
+### Okay now we can try out Functions, and Methods.
+
+Firstly, let's note there is a difference. 
+A Function, is a in-file block of code that allows you to control the flow of your styling program, however you please. This will mostly be used in conjunction with large tasks, events (which we will explore in a bit), and calling a function from outside of the file (such as in the native language.)
+
+A function may contain styling directives, templates, variables, events- everything a file might (with the exclusion of imports).
+
+It is also noteworthy that Functions are parameterless. This was purposeful in keeping implementations of the language light- any logic you might want to emulate can be done through simply referencing or creating variables. If you want more control later, you'll be interested in the DataSelectors portion of the syntax guide.
+
+Lets take a look at an example of a function that colors everything in the window (as per XML example) to black:
+
+![](https://image.ibb.co/g9so6m/Base_language_capture_4.png)
+
+**What about Methods?**
+Methods are means of running a callback that has been set in the host-language.
+Methods are not editable from inside the styling sheet, and as such they are only callable.
+
+Simple putting an `*` asterisk in front of a function-call will flag it as a method-call.
+`*nativeMethod()` Will call the method whos binded to the styling-environment program witht he id "nativeMethod".
+The means of binding the method is up to the implementor, though it should be quite simple and abide by the Styler-specification, which can be viewed on this githubs Wiki.

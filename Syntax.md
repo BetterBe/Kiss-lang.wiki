@@ -58,3 +58,12 @@ Simply putting an `*` asterisk in front of a function-call will flag it as a met
 The means of binding the method is up to the implementor, though it should be quite simple and abide by the Styler-specification, which can be viewed on this githubs Wiki.
 
 **NOTE:** Functions/Methods can be called from within templates, styling-fields, other functions, or as a top-level call.
+***
+#### Things are about to get pretty crazy, Man.
+
+You've come a long way. You've learnt to create and modify variables, style UI components, call functions and methods, and even use a couple templates. Now we get to the meat of the functionality; Of Which we are afforded quick prototyping of interdependent systems. Events will allow us to define and run styling-directives as callbacks to actions performed in the application!
+
+For the sake of this syntax demonstration, we will be assuming `ButtonA` From our XML example is able to be clicked with the left-mouse-button, and right-mouse-button. When it is clicked, it will perform a callback in the form of an event. An Event is close-to the "Actor Model" of callbacks.
+
+When we left-click on the item, the event `OnLeftClick` will ring, and when we right-click on the item, the event `OnRightClick` will ring.
+

@@ -90,3 +90,14 @@ Let's take a look at an example:
 
 ![](https://image.ibb.co/hBFgbm/Base_language_capture_6.png)
 
+If you need to change multiple UI components per-event, you should delegate that responsibility to a function call.
+
+#### It's time to store an Event.
+
+What if we want to define an event without running it? Like hey, I want to keep it here for later, and I dont really want to define it in a function either. I'm picky and I want to be able to control the event whenever I want. I want to enable it and disable it, and I want to be able to group events together if I so choose.
+
+Well theoretically picky person, I got the solution for you.
+
+If you would like to store an event as a variable, it will not run once you declare it. To store an event as a variable, the following format is employed:
+
+`var eventVariableName = stylingHeader : eventName {}`

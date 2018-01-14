@@ -151,7 +151,10 @@ You may apply a Data-Selector to any portion of a selection chain.
 `.button[var debounce = true] > .subButton[var debounce = true] {} `
 
 Lastly, you can use '!=' to check if something does *not* equal something.
+Lets show a real example, quickly. We will assume that whenever a button is clicked, it will check if the window is open, and if it is, the button will call a native method. If not, it will call a different native method.
+Note, this time the window is declaring the variable "open", not defining a tag in this example.
 
+![](https://image.ibb.co/iY8ChR/Base_language_capture_9.png)
 
 
 

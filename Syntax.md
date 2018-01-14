@@ -75,3 +75,11 @@ Lets take a look at an example from our situation above:
 ![](https://image.ibb.co/ckMFmm/Base_language_capture_5.png)
 
 It might go without saying that when we left-click ButtonA, we will make in invisible, and call a function.
+
+There is though, a zesty feature, called event pointers. An event pointer works as such:
+`Something Happens to itemA, so we style something else because of it.`
+
+Of course we can accomplish this with simply calling a function, but it's a bit of syntactic sugar to allow us quick prototyping with, ofcourse, no performance loss.
+
+The format for a pointer is as such: `stylingHeader : eventName  ->  stylingHeader`
+

@@ -118,7 +118,9 @@ When styling an item 'conditionally' we wouldn't want to check, perhaps, two thi
 Well the variable part is self explanatory. What about the flagging? To allow the developer this ability, we have a list of "tags" inside any given UI component (as per library implementation). You can assign a arbitrary tag inside your UI component to whatever you might like as a value. Debounce anyone? 
 
 I also didn't tell you how to assign a tag to an item. Inside a styling-field you can simple put:
+
 `@tagName: value`
+
 Substitute the tagName and value with whatever you might like. It will place a tag named 'tagName' into the UI component whos being modified, and make its value equal to the value specified.
 
 A quick example of tagging an object:
@@ -129,6 +131,27 @@ Of course We are assuming we gave the window a OnOpen event, but you understand 
 Although not explicitely stated previously, you can ser variabled from inside a styling field. This allows greater control flow.
 
 To set a variable inside a styling field, do the same as the tag, but with the following format:
+
 `var varName: value`
+
+#### Onto the conditionals.
+
+What if we want to check if a debounce is set to true? What if we want to get only the elements who have a tag set to "Shipoopi"? Or not set to it?
+
+The selectors you use to retreive items to style don't actually give you a singular item. They give you a list, which might contain 1 or more items. For example, if I had multiple buttons in our XML example, using `.button` to retrieve some would give me a list of all of them who have the ID. The Data-Selectors will specify which of those can be included in the list.
+
+Lets look at the format, using the buttons as an example:
+
+`.button[var varName = true, @clicked = true] {}`
+
+In this quickly formatted example, we are checking if the variable "varName" is equal to true, and we are checking if the "clicked" tag exists and is equal to true, inside any of the given buttons. If both conditions are met, the UI is added to your list of items being styled.
+
+You may apply a Data-Selector to any portion of a selection chain.
+
+`.button[var debounce = true] > .subButton[var debounce = true] {} `
+
+Lastly, you can use '!=' to check if something does *not* equal something.
+
+
 
 

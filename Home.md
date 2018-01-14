@@ -7,7 +7,9 @@ Current implementations for the language have been provided in Kotlin, with C++ 
 ### Some Links
 
 **Implementations (V1.0)**
+
 The Kotlin implementation can be found here:
 
 **Specifications (V1.0)**
-The Syntax can be found here: 
+
+The Syntax can be found [Here](https://github.com/BetterBe/Kiss-lang/wiki/Syntax)

@@ -4,7 +4,7 @@ First off, we need the JAR, so go download it [Here](https://sourceforge.net/pro
 
 After you got that fair bit going for you, take notice that the current JVM implementation is written in **Kotlin**, and because of this, there's a little bit of boiler-plate we have to write (for now), though it's not much and it's worth the value it will bring in terms of project organization; It's also fair to note that its minimal boilerplate.
 
-This tutorial will be written in **Java**, one will easily see how to convert to **Kotlin** if need be.
+This tutorial will be written in **Java**, one will easily see how to convert to **Kotlin** if need be. Otherwise, I'll be making a Kotlin quick-start guide as well.
 
 For this Quick-start, we are assuming that the editor of choice in IntelliJ IDEA. If you are using eclipse or another editor, you may have to adjust the file-path of the `.kss` file you would like to run.
 

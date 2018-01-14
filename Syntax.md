@@ -63,7 +63,7 @@ The means of binding the method is up to the implementor, though it should be qu
 
 You've come a long way. You've learnt to create and modify variables, style UI components, call functions and methods, and even use a couple templates. Now we get to the meat of the functionality; Of Which we are afforded quick prototyping of interdependent systems. Events will allow us to define and run styling-directives as callbacks to actions performed in the application!
 
-###Events
+### Events
 
 For the sake of this syntax demonstration, we will be assuming `ButtonA` From our XML example is able to be clicked with the left-mouse-button, and right-mouse-button. When it is clicked, it will perform a callback in the form of an event. An Event is close-to the "Actor Model" of callbacks. Putting an event in your UI classes will depend on the language implementation, but will of course should abide by the general Event-specification found on this wiki.
 
@@ -108,6 +108,7 @@ If we want to enable it, we 'connect' it. If we want to disable it, we 'disconne
 ![](https://image.ibb.co/fFh8p6/Base_language_capture_7.png)
 
 You may connect or disconnect an event at any point in the program, including inside styling fields.
+***
+### The Final Battle: DataSelectors
 
-
-
+There's something I didn't tell you

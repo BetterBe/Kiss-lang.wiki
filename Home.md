@@ -10,7 +10,7 @@ Current implementations for the language have been provided as a JAR, and a C++ 
 
 A quickstart Guide for Java/JVM can be found [Here](https://github.com/BetterBe/Kiss-lang/wiki/JVM-Quick-Start-Guide)
 
-The JVM implementation can be downloaded [Here](https://sourceforge.net/projects/kiss-lang/files/KSS1.0.jar/download)
+The JVM implementation can be downloaded [Here](https://sourceforge.net/projects/kiss-lang/files/), be sure to download the last modified KSS Jar. 
 
 **Specifications (V1.0)**
 

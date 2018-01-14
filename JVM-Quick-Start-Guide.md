@@ -2,5 +2,133 @@
 
 First off, we need the JAR, so go download it [Here](https://sourceforge.net/projects/kiss-lang/files/), be sure to download the last modified KSS Jar. 
 
-After you got that fair bit going for you, take notice that the current JVM implementation is written in Kotlin, and because of this, there's a little bit of boiler-plate we have to write (for now), though it's not much and it's worth the value it will bring in terms of project organization.
+After you got that fair bit going for you, take notice that the current JVM implementation is written in **Kotlin**, and because of this, there's a little bit of boiler-plate we have to write (for now), though it's not much and it's worth the value it will bring in terms of project organization; It's also fair to note that its minimal boilerplate.
+
+This tutorial will be written in **Java**, one will easily see how to convert to **Kotlin** if need be.
+
+For this Quick-start, we are assuming that the editor of choice in IntelliJ IDEA. If you are using eclipse or another editor, you may have to adjust the file-path of the `.kss` file you would like to run.
+
+We are also assuming that you have a UI library ready to be modified to allow components to be edited with KSS, but if you do not, don't fret- We'll be making test-level classes in **Java**
+
+
+First off, there's only `3` boiler-plate classes we need to make to get this to work, and we'll be done in about 5 minutes [less if you c/p ;( ].
+
+
+### The UI Class
+We will be `implementing` a class called `KSSNode` into the super-class of all the UI we want to edit in the future.
+For the sake of this quick-start, we will simply make a class called UIBaseClass, which all of our UI will extend from. Its worth noting that because this is a interface- you'll be able to choose if you want your super-class to implement KSSNode, or if you only want a specific subset of UI classes.
+
+Lets get started.
+We need a class with the following properties and methods, I'll explain afterward:
+
+```java
+
+public class UIBaseClass implements KSSNode {
+
+    KSSNode kss_parent = null;
+    String kss_id = "ui";
+    String kss_name = "ui";
+    ArrayList<KSSNode> kss_children = new ArrayList<KSSNode>();
+    HashMap<String,KSSEvent> kss_eventList = new HashMap<String, KSSEvent>();
+    HashMap<String,Object> kss_tags = new HashMap<String,Object>();
+
+    public KSSNode getKss_parent() {
+        return kss_parent;
+    }
+
+    public void setKss_parent(KSSNode kssNode) {
+        kss_parent = kssNode;
+    }
+
+    public String getKss_id() {
+        return kss_id;
+    }
+
+    public void setKss_id(String s) {
+        kss_id = s;
+    }
+
+    public String getKss_name() {
+        return kss_name;
+    }
+
+    public void setKss_name(String s) {
+        kss_id = s;
+    }
+
+    public ArrayList<KSSNode> getKss_children() {
+        return kss_children;
+    }
+
+    public HashMap<String, KSSEvent> getKss_eventList() {
+        return kss_eventList;
+    }
+
+    public HashMap<String, Object> getKss_tags() {
+        return kss_tags;
+    }
+
+    public Object setTag(String s, Object o) {
+        return kss_tags.put(s,o);
+    }
+
+    public Object getTag(String s) {
+        return kss_tags.get(s);
+    }
+
+    public void addChild(KSSNode kssNode) {
+        kssNode.unparent();
+        kssNode.setKss_parent(this);
+        kss_children.add(kssNode);
+    }
+
+    public void removeChild(KSSNode kssNode) {
+        kss_children.remove(kssNode);
+    }
+
+    public void unparent() {
+        if(kss_parent!=null){
+            kss_parent.removeChild(this);
+        }
+        setKss_parent(null);
+    }
+
+    public KSSEvent registerEvent(String s, KSSEvent kssEvent) {
+        kss_eventList.put(s, kssEvent);
+        return kssEvent;
+    }
+
+    public void getChildrenWithName(ArrayList<KSSNode> arrayList, String s) {
+        for(KSSNode child : kss_children){
+            if(child.getKss_name().equals(s)){
+                arrayList.add(child);
+            }
+        }
+    }
+
+    public void getChildrenWithId(ArrayList<KSSNode> arrayList, String s) {
+        for(KSSNode child : kss_children){
+            if(child.getKss_id().equals(s)){
+                arrayList.add(child);
+            }
+        }
+    }
+}
+```
+
+The parent and children portions refer to the hierarchy of UI components, the event-list will store event information, tags will store tag-information, and the name & id are used to interface with the object inside a `.kss` file. The getters/setters are exactly as they seem.
+
+Now when we want a UI class to be able to interface with a KSS file, we just need to extend from this class; and that my friends is easy.
+
+We will make a UI class which has a testing property we can modifier with a styler in a bit, and an event we will register with the object for use later on. If you do not understand what the event is for, I recommend looking at the syntax guidelines.
+This class doesn't count as one of the boilerplate classes, its just an example of one we can now modify.
+
+```java
+public class UI extends UIBaseClass {
+
+    KSSEvent testEvent = registerEvent("OnTest", new KSSEvent());
+
+    boolean debounce = false;
+}
+```
 

@@ -101,3 +101,13 @@ Well theoretically picky person, I got the solution for you.
 If you would like to store an event as a variable, it will not run once you declare it. To store an event as a variable, the following format is employed:
 
 `var eventVariableName = stylingHeader : eventName {}`
+
+By default, this event will not be started. It will be defaulted to disabled.
+If we want to enable it, we 'connect' it. If we want to disable it, we 'disconnect' the event. Lets look at an example:
+
+![](https://image.ibb.co/fFh8p6/Base_language_capture_7.png)
+
+You may connect or disconnect an event at any point in the program, including inside styling fields.
+
+
+

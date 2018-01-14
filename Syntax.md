@@ -50,7 +50,7 @@ Lets take a look at an example of a function that colors everything in the windo
 Methods are means of running a callback that has been set in the host-language.
 Methods are not editable from inside the styling sheet, and as such they are only callable.
 
-Simple putting an `*` asterisk in front of a function-call will flag it as a method-call.
+Simply putting an `*` asterisk in front of a function-call will flag it as a method-call.
 
 `*nativeMethod()`
 

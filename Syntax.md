@@ -54,7 +54,7 @@ Simply putting an `*` asterisk in front of a function-call will flag it as a met
 
 `*nativeMethod()`
 
- Will call the method whos binded to the styling-environment program witht he id "nativeMethod".
+ Will call the method whos binded to the styling-environment program witht he ID "nativeMethod".
 The means of binding the method is up to the implementor, though it should be quite simple and abide by the Styler-specification, which can be viewed on this githubs Wiki.
 
 **NOTE:** Functions/Methods can be called from within templates, styling-fields, other functions, or as a top-level call.

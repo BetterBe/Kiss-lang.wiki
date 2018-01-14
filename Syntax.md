@@ -25,3 +25,8 @@ For the sake of this example, we will pretend that we included XML into our UI p
 As stated previously, we can use a selector to select a group of UI components to style, or select a group of UI components to look into for more UI to style.
 
 Playing off the XML example above, we will go inside the window, and select some element we want.
+
+![](https://image.ibb.co/ktwjCR/Base_language_capture_3.png)
+
+It is worth mentioning that there is no depth of descendants you cannot reach. This is philosophically deep. It implies we can use the following pseudo-code:
+1st-element > 2nd-element .. > N'th-element {}

@@ -63,6 +63,8 @@ The means of binding the method is up to the implementor, though it should be qu
 
 You've come a long way. You've learnt to create and modify variables, style UI components, call functions and methods, and even use a couple templates. Now we get to the meat of the functionality; Of Which we are afforded quick prototyping of interdependent systems. Events will allow us to define and run styling-directives as callbacks to actions performed in the application!
 
+###Events
+
 For the sake of this syntax demonstration, we will be assuming `ButtonA` From our XML example is able to be clicked with the left-mouse-button, and right-mouse-button. When it is clicked, it will perform a callback in the form of an event. An Event is close-to the "Actor Model" of callbacks. Putting an event in your UI classes will depend on the language implementation, but will of course should abide by the general Event-specification found on this wiki.
 
 When we left-click on the item, the event `OnLeftClick` will ring, and when we right-click on the item, the event `OnRightClick` will ring.
@@ -82,4 +84,9 @@ There is though, a zesty feature, called event pointers. An event pointer works 
 Of course we can accomplish this with simply calling a function, but it's a bit of syntactic sugar to allow us quick prototyping with, ofcourse, no performance loss.
 
 The format for a pointer is as such: `stylingHeader : eventName  ->  stylingHeader`
+
+Let's say we want to edit what happens to the Image when ButtonA is clicked- well, that's what this is for.
+Let's take a look at an example:
+
+![](https://image.ibb.co/hBFgbm/Base_language_capture_6.png)
 

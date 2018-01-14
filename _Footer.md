@@ -1,1 +1,1 @@
-Footer
+Kiss-lang Copyright 2018, Richard J. Laxgang Jr.

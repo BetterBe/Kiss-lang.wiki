@@ -4,5 +4,10 @@ Kiss is UX-Library agnostic. It is not intended to be used by a singular UX libr
 
 Current implementations for the language have been provided in Kotlin, with C++ in the works. A Web-friendly version is under consideration.
 
-**Here's a JAR:**
+### Some Links
 
+**Implementations (V1.0)**
+The Kotlin implementation can be found here:
+
+**Specifications (V1.0)**
+The Syntax can be found here: 

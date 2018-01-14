@@ -111,4 +111,17 @@ You may connect or disconnect an event at any point in the program, including in
 ***
 ### The Final Battle: DataSelectors
 
-There's something I didn't tell you
+There's something I didn't tell you. You can style items conditionally. For any example of this, its important to note that you need a meager level of abstract imagination when following an example, but no worries, we'll see them through.
+
+When styling an item 'conditionally' we wouldn't want to check, perhaps, two things about either the styling-sheet, or the object itself. We want to know if a variable equals something (or does not equal something), and we also might want to see if an item has been 'flagged' with a value of some sort.
+
+Well the variable part is self explanatory. What about the flagging? To allow the developer this ability, we have a list of "tags" inside any given UI component (as per library implementation). You can assign a arbitrary tag inside your UI component to whatever you might like as a value. Debounce anyone? 
+
+I also didn't tell you how to assign a tag to an item. Inside a styling-field you can simple put:
+`@tagName: value`
+Substitute the tagName and value with whatever you might like. It will place a tag named 'tagName' into the UI component whos being modified, and make its value equal to the value specified.
+
+A quick example of tagging an object:
+
+![](https://image.ibb.co/cEaTp6/Base_language_capture_8.png)
+

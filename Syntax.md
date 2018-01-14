@@ -125,3 +125,10 @@ A quick example of tagging an object:
 
 ![](https://image.ibb.co/cEaTp6/Base_language_capture_8.png)
 
+Of course We are assuming we gave the window a OnOpen event, but you understand the concept.
+Although not explicitely stated previously, you can ser variabled from inside a styling field. This allows greater control flow.
+
+To set a variable inside a styling field, do the same as the tag, but with the following format:
+`var varName: value`
+
+

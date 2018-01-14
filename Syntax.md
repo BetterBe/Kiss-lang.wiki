@@ -51,7 +51,9 @@ Methods are means of running a callback that has been set in the host-language.
 Methods are not editable from inside the styling sheet, and as such they are only callable.
 
 Simple putting an `*` asterisk in front of a function-call will flag it as a method-call.
+
 `*nativeMethod()`
+
  Will call the method whos binded to the styling-environment program witht he id "nativeMethod".
 The means of binding the method is up to the implementor, though it should be quite simple and abide by the Styler-specification, which can be viewed on this githubs Wiki.
 

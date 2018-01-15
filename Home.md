@@ -8,6 +8,8 @@ Current implementations for the language have been provided as a JAR, and a C++ 
 
 **License** can be found [Here](https://github.com/BetterBe/Kiss-lang/blob/master/LICENSE)
 
+**Source Code** can be found [Here](https://github.com/BetterBe/Kiss-lang-source-code) (due to my disorganization)
+
 **Implementations (V1.0)**
 
 A quickstart Guide for Java/JVM can be found [Here](https://github.com/BetterBe/Kiss-lang/wiki/JVM-Quick-Start-Guide)

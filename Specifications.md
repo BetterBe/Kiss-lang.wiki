@@ -15,3 +15,35 @@ This is the execution order for any given portion of the program:
 8th. Connections
 9th. Disconnections
 ```
+### Naming Conventions
+**Variable, Template, and Function** names should be `lower-case and have under-scores separate the words`
+
+Ex.
+```css
+var bool_variable: true
+
+fun hello_function{}
+
+template hello_temp{}
+
+```
+
+**Styling attributes (such as color, visibility, or an UI property being modifies** Should be all lower-case with `dashes [-]` separating words.
+Ex.
+```css
+element{
+   image-color: rgb(0,0,0),
+   size-x: 100% + 2px
+}
+```
+
+**Event** names should reflect the spelling of your event within your native code, while maintaining a 'On' in front of the name.
+If you have, for example, an event inside a UI called 'Clicked', the event name should be 'OnClicked'
+
+Ex.
+```css
+window > ui : OnClick{
+   do_somthing()
+}
+```
+

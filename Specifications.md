@@ -28,7 +28,7 @@ template hello_temp{}
 
 ```
 
-**Styling attributes (such as color, visibility, or an UI property being modifies** Should be all lower-case with `dashes [-]` separating words.
+**Styling attributes (such as color, visibility, or an UI property being modified)** Should be all lower-case with `dashes [-]` separating words.
 Ex.
 ```css
 element{
